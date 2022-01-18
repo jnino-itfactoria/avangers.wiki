@@ -2,5 +2,7 @@
 
 Hello, welcome to the avenger wiki
 
+[Contactanos](ContactUs)
+
 
 
